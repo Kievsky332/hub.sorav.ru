@@ -52,6 +52,8 @@
 | **Money_Site** | Калькулятор заработка в реальном времени | JavaScript, CSS | [Сайт](https://kievsky332.github.io/Money_Site/) • [Код](https://github.com/kievsky332/Money_Site/) |
 | **BuSsite** | Прототип сайта со скримером для проверки внимательности | JavaScript, CSS, API | [Сайт](https://kievsky332.github.io/BuSsite/) • [Код](https://github.com/kievsky332/BuSsite/) |
 | **Лурам** | Прототип мессенджера "Luram" | JavaScript, CSS | [Сайт](https://kievsky332.github.io/luram-offline) • [Код](https://github.com/kievsky332/luram-offline/) |
+| **vizit.sorav.ru** | Минималистичный сайт-визитка со счетчиком и ссылками на контакты и проекты | HTML, CSS | [Сайт](https://vizit.sorav.ru) • [Код](https://github.com/Kievsky332/vizit.sorav.ru) |
+| **l.i.s.t** | Одностраничное веб-приложение (SPA) для ведения и отображения списка пользователей | Vue 3, Vite, JavaScript | [Сайт](https://list.sorav.ru) • [Код](https://github.com/Kievsky332/l.i.s.t) |
 | **Find a spot** | Мини-игра: найди точку менее чем за 2 секунды | JavaScript, CSS | [Сайт](https://kievsky332.github.io/find-a-spot/) • [Код](https://github.com/kievsky332/find-a-spot/) |
 | **Cutl** | Псевдо-сократитель ссылок с визуальными эффектами (⚠️ мигающие цвета) | JavaScript, Tailwind CSS | [Сайт](https://kievsky332.github.io/Cutl/) • [Код](https://github.com/Kievsky332/Cutl) |
 | **Dzr.Progs** | Сайт для дзержинского прогульщика.  Сайт о статьях о походах. | PHP, Tailwind CSS | [Сайт](https://luram.sorav.ru/dzr) |
