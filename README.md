@@ -1,11 +1,11 @@
 # hub.sorav.ru
 Сайт, для отображения всех моих сайтов. <!-- описание репозитория -->
 <!--Блок информации о репозитории в бейджах-->
-![Static Badge](https://img.shields.io/badge/Kievsky332-sorav.online-blue)
-![GitHub top language](https://img.shields.io/github/languages/top/Kievsky332/sorav.online)
-![GitHub](https://img.shields.io/github/license/Kievsky332/sorav.online)
-![GitHub Repo stars](https://img.shields.io/github/stars/Kievsky332/sorav.online)
-![GitHub issues](https://img.shields.io/github/issues/Kievsky332/sorav.online)
+![Static Badge](https://img.shields.io/badge/Kievsky332-hub.sorav.ru-blue)
+![GitHub top language](https://img.shields.io/github/languages/top/Kievsky332/hub.sorav.ru)
+![GitHub](https://img.shields.io/github/license/Kievsky332/hub.sorav.ru)
+![GitHub Repo stars](https://img.shields.io/github/stars/Kievsky332/hub.sorav.ru)
+![GitHub issues](https://img.shields.io/github/issues/Kievsky332/hub.sorav.ru)
 
 
 
@@ -14,7 +14,7 @@
 
 1. Клонирование репозитория 
 
-```git clone https://github.com/Kievsky332/sorav.online.git```
+```git clone https://github.com/Kievsky332/hub.sorav.ru.git```
 
 2. Откройте сайт
 
@@ -28,11 +28,11 @@
 <!--Поддержка-->
 ## Поддержка
 Если у вас возникли сложности или вопросы по использованию сайта, создайте 
-[обсуждение](https://github.com/Kievsky332/sorav.online/issues/new/choose) в данном репозитории или напишите на электронную почту <admin@sorav.ru>.
+[обсуждение](https://github.com/Kievsky332/hub.sorav.ru/issues/new/choose) в данном репозитории или напишите на электронную почту <admin@sorav.ru>.
 
 <!--зависимости-->
 ## Зависимости
-Эта сайт написан HTML & CSS & JS ( с правками от нейросетей), или если он не работает на какой-либо версии, то напишите в [поддержку](https://github.com/Kievsky332/sorav.online#поддержка)
+Эта сайт написан HTML & CSS & JS ( с правками от нейросетей), или если он не работает на какой-либо версии, то напишите в [поддержку](https://github.com/Kievsky332/hub.sorav.ru#поддержка)
 
 <!--описание коммитов-->
 ## Сайты
