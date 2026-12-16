@@ -15,6 +15,20 @@ const projects = [
         codeUrl: "https://github.com/kievsky332/chatgpt/"
     },
     {
+        name: "vizit.sorav.ru",
+        description: "Минималистичный сайт-визитка со счетчиком и ссылками на контакты и проекты",
+        lang: ["HTML", "CSS"],
+        siteUrl: "https://vizit.sorav.ru",
+        codeUrl: "https://github.com/kievsky332/vizit.sorav.ru"
+    },
+    {
+        name: "l.i.s.t",
+        description: "Одностраничное веб-приложение (SPA) для ведения и отображения списка пользователей",
+        lang: ["Vue 3", "Vite", "JavaScript"],
+        siteUrl: "https://list.sorav.ru",
+        codeUrl: "https://github.com/kievsky332/l.i.s.t"
+    },
+    {
         name: "Gemini-tailwind",
         description: "Пародия на интерфейс Gemini, написанная на Tailwind",
         lang: ["Tailwind"],
